@@ -1,0 +1,12 @@
+.card {
+  border-radius: 12px;
+  border: none;
+}
+.custom{
+    gap: 260px;
+}
+.hidden{
+  display: none;
+}
+
+
